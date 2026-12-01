@@ -49,7 +49,7 @@ int age = 25;                       // Whole number
 double height = 5.9;                // Decimal number
 decimal salary = 45000.50m;         // Financial values
 char grade = 'A';                   // Single character
-string name = "Sahil";              // Text
+string name = "Raven";              // Text
 bool isLearning = true;             // True or false
 
 // var allows the compiler to determine the data type
